@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tally — Financial Workflow Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">T</span>
+    <div>
+      <h1>Tally</h1>
+      <p>Financial workflow assistant for micro-businesses</p>
+    </div>
+  </div>
+  <div class="model-badge" id="modelBadge">
+    <span class="dot" id="modelDot"></span>
+    <span id="modelBadgeText">{{ model }} · local runtime</span>
+  </div>
+</header>
+
+<main class="layout">
+
+  <!-- LEFT RAIL: workflow stepper -->
+  <nav class="tape" aria-label="Workflow steps">
+    <ol id="stepList">
+      <li data-step="1" class="active"><span class="n">1</span>Select or paste records</li>
+      <li data-step="2"><span class="n">2</span>AI analysis</li>
+      <li data-step="3"><span class="n">3</span>Review &amp; correct</li>
+      <li data-step="4"><span class="n">4</span>VAT check</li>
+      <li data-step="5"><span class="n">5</span>Approve to ledger</li>
+      <li data-step="6"><span class="n">6</span>Ledger insights</li>
+      <li data-step="7"><span class="n">7</span>Evidence</li>
+    </ol>
+  </nav>
+
+  <!-- MAIN PANEL -->
+  <section class="panel">
+
+    <!-- STEP 1+2: intake -->
+    <div class="card" id="intakeCard">
+      <h2>1 &middot; Paste or select receipt / invoice records</h2>
+      <p class="hint">Pick one or more supplied records to load them, or paste your own. Separate multiple records with a blank line or <code>---</code>.</p>
+
+      <div class="sample-grid" id="sampleGrid" aria-label="Supplied synthetic records"></div>
+
+      <textarea id="rawText" rows="7" placeholder="Paste receipt or invoice text here…"></textarea>
+
+      <div class="row between">
+        <button class="btn ghost" id="clearBtn" type="button">Clear</button>
+        <button class="btn primary" id="analyzeBtn" type="button">Submit for AI analysis →</button>
+      </div>
+
+      <div class="status" id="intakeStatus" role="status"></div>
+    </div>
+
+    <!-- STEP 3-5: extraction results -->
+    <div class="card" id="resultsCard" hidden>
+      <h2>3 &middot; Review, correct &amp; approve transactions</h2>
+      <p class="reasoning" id="reasoningSummary"></p>
+      <div id="txnList" class="txn-list"></div>
+    </div>
+
+    <!-- STEP 6-7: ledger + insights -->
+    <div class="card" id="ledgerCard" hidden>
+      <div class="row between">
+        <h2>5 &middot; Approved ledger</h2>
+        <div class="ledger-total" id="ledgerTotal">R 0.00</div>
+      </div>
+      <table class="ledger-table">
+        <thead><tr><th>Merchant</th><th>Date</th><th>Category</th><th>Total</th><th>VAT</th><th></th></tr></thead>
+        <tbody id="ledgerBody"></tbody>
+      </table>
+      <div class="row between">
+        <button class="btn ghost" id="clearLedgerBtn" type="button">Clear ledger</button>
+        <button class="btn primary" id="insightsBtn" type="button">6 &middot; Run ledger insights →</button>
+      </div>
+      <div class="status" id="ledgerStatus" role="status"></div>
+    </div>
+
+    <div class="card" id="insightsCard" hidden>
+      <h2>7 &middot; Insights &amp; evidence</h2>
+      <p class="hint">Every insight below is grounded in the ledger transactions shown — click an evidence tag to jump to it.</p>
+      <div id="insightsList" class="insights-list"></div>
+    </div>
+
+  </section>
+</main>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

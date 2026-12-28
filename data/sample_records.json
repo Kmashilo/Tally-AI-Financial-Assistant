@@ -1,0 +1,52 @@
+[
+  {
+    "id": "r1",
+    "label": "R1 — Bean There Coffee Roasters (clean)",
+    "raw_text": "Receipt - Bean There Coffee Roasters\nDate: 2026-07-03\nItems: 2x Flat White, 1x Croissant\nTotal: R 148.50 (VAT included)\nPayment: Card"
+  },
+  {
+    "id": "r2",
+    "label": "R2 — Bean There Coffee Roasters (possible duplicate of R1)",
+    "raw_text": "Receipt - Bean There Coffee Roasters\nDate: 2026-07-03\nItems: 2x Flat White, 1x Croissant\nTotal: R 148.50 (VAT included)\nPayment: Card ending 4471"
+  },
+  {
+    "id": "r3",
+    "label": "R3 — Makro Woodmead (missing total)",
+    "raw_text": "Tax Invoice - Makro Woodmead\nDate: 2026-07-05\nItems: Printer paper x3 boxes, toner cartridge\nSubtotal: R 1,240.00\nVAT: see attached slip (illegible)\nTotal: ___\nPayment: EFT"
+  },
+  {
+    "id": "r4",
+    "label": "R4 — Thabo's Hardware (conflicting VAT figures)",
+    "raw_text": "Invoice #INV-3391 - Thabo's Hardware & Tools\nDate: 2026-07-08\nItems: Cement 5 bags, paint 10L\nTotal excl VAT: R 890.00\nVAT (15%): R 148.50\nTotal incl VAT: R 1,003.00\nPayment: Cash"
+  },
+  {
+    "id": "r5",
+    "label": "R5 — Spaza Shop Airtime (no VAT, informal)",
+    "raw_text": "Handwritten note: bought airtime R50 and 2 loaves bread R38.90 from Spaza shop on corner, cash, no receipt given, 9 July"
+  },
+  {
+    "id": "r6",
+    "label": "R6 — Takealot Business (large one-off, outlier)",
+    "raw_text": "Tax Invoice - Takealot.com (Business Account)\nOrder date: 2026-07-11\nItems: 1x Laptop Dell Latitude, 1x Docking Station\nTotal: R 24,899.00 (VAT included)\nPayment: Business card"
+  },
+  {
+    "id": "r7",
+    "label": "R7 — Google Workspace subscription (July)",
+    "raw_text": "Invoice - Google Workspace Business Starter\nBilling date: 2026-07-01\nDescription: Monthly subscription, 1 user\nTotal: R 89.00 (VAT included)\nPayment: Auto-billed card"
+  },
+  {
+    "id": "r8",
+    "label": "R8 — Google Workspace subscription (June, for pattern)",
+    "raw_text": "Invoice - Google Workspace Business Starter\nBilling date: 2026-06-01\nDescription: Monthly subscription, 1 user\nTotal: R 89.00 (VAT included)\nPayment: Auto-billed card"
+  },
+  {
+    "id": "r9",
+    "label": "R9 — Freelance design payment received (no date)",
+    "raw_text": "Note to self: client Nomvula paid for logo design work, amount R3,500, VAT not registered for this business yet, need to log it"
+  },
+  {
+    "id": "r10",
+    "label": "R10 — Pick n Pay fuel & groceries (mixed, ambiguous category)",
+    "raw_text": "Receipt - Pick n Pay Hyper\nDate: 2026-07-14\nItems: Fuel voucher R500, groceries R312.40\nTotal: R 812.40 (VAT included where applicable, fuel is VAT-exempt)\nPayment: Card"
+  }
+]
